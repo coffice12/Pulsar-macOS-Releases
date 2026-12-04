@@ -1,0 +1,15 @@
+{
+  "version": "0.9.0",
+  "build": 1,
+  "tag": "v0.9.0",
+  "commit": "78e7d3d7f4f1",
+  "published_at": "2026-12-04T08:39:35Z",
+  "repo": "coffice12/Pulsar-macOS-Releases",
+  "zip_url": "https://github.com/coffice12/Pulsar-macOS-Releases/releases/download/v0.9.0/Pulsar-macOS-App-v0.9.0-x86_64.zip",
+  "zip_sha256": "24b65055ba69fae08fa97bca434e6e7435e3ab3401954c8e1dc4a4796edcb952",
+  "zip_size": 25076730,
+  "dmg_url": "https://github.com/coffice12/Pulsar-macOS-Releases/releases/download/v0.9.0/Pulsar-macOS-v0.9.0-x86_64.dmg",
+  "dmg_sha256": "b783d7298570cddb4ad9f0a397e294e0fd8e74af9ac026effbffb5581d655f0b",
+  "suite_url": null,
+  "notes": "Pulsar + AlienControl v0.9.0 (Build #1) — Unified macOS x86_64 hardware monitor & Alienware Command Center (100% Rust Slint UI)"
+}
