@@ -1,15 +1,15 @@
 {
   "version": "0.9.0",
-  "build": 3,
+  "build": 4,
   "tag": "v0.9.0",
-  "commit": "9762641135b9",
-  "published_at": "2026-12-04T12:29:42Z",
+  "commit": "b2730c6a87b5",
+  "published_at": "2026-12-04T13:20:30Z",
   "repo": "coffice12/Pulsar-macOS-Releases",
   "zip_url": "https://github.com/coffice12/Pulsar-macOS-Releases/releases/download/v0.9.0/Pulsar-macOS-App-v0.9.0-x86_64.zip",
-  "zip_sha256": "af71e791d2c17876286fce4eb854e7f7859bd68e64883c19516c965c44e702a1",
-  "zip_size": 25173479,
+  "zip_sha256": "899ede8ffe27a9c7e96ff46adb9cc346b45e16c08738fb9b30791d152e7ea7e3",
+  "zip_size": 25190252,
   "dmg_url": "https://github.com/coffice12/Pulsar-macOS-Releases/releases/download/v0.9.0/Pulsar-macOS-v0.9.0-x86_64.dmg",
-  "dmg_sha256": "889f082e8d80e31fbe8968f4d7a136071ce3b512d0799c58940ff79dc1dcb26d",
+  "dmg_sha256": "8a5a209b117af836ea38eda0fda8348a65f1e97ae7643251412b40db655e7595",
   "suite_url": null,
-  "notes": "Pulsar + AlienControl v0.9.0 (Build #3) — Unified macOS x86_64 hardware monitor & Alienware Command Center (100% Rust Slint UI)"
+  "notes": "Pulsar + AlienControl v0.9.0 (Build #4) — Unified macOS x86_64 hardware monitor & Alienware Command Center (100% Rust Slint UI)"
 }
