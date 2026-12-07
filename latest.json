@@ -1,15 +1,15 @@
 {
-  "version": "0.9.0",
-  "build": 6,
-  "tag": "v0.9.0",
-  "commit": "b0e7c6c31907",
-  "published_at": "2026-12-04T13:39:42Z",
+  "version": "0.9.1",
+  "build": 2,
+  "tag": "v0.9.1",
+  "commit": "c433bf1b0311",
+  "published_at": "2026-12-06T23:13:40Z",
   "repo": "coffice12/Pulsar-macOS-Releases",
-  "zip_url": "https://github.com/coffice12/Pulsar-macOS-Releases/releases/download/v0.9.0/Pulsar-macOS-App-v0.9.0-x86_64.zip",
-  "zip_sha256": "7d6cab34625ce705a3e07ce62d8507badaa0366ce84fcfb0f311047fa0604566",
-  "zip_size": 25216516,
-  "dmg_url": "https://github.com/coffice12/Pulsar-macOS-Releases/releases/download/v0.9.0/Pulsar-macOS-v0.9.0-x86_64.dmg",
-  "dmg_sha256": "775a2b19d4436fe95868c5588d9699c56bae1a8734d1d822706faf141afed268",
+  "zip_url": "https://github.com/coffice12/Pulsar-macOS-Releases/releases/download/v0.9.1/Cafelab-mac-App-v0.9.1-x86_64.zip",
+  "zip_sha256": "5167d4a7017c4980a73133efee3e3ef403f4bf5368994f3a3087d4eef62b9659",
+  "zip_size": 792756126,
+  "dmg_url": "https://github.com/coffice12/Pulsar-macOS-Releases/releases/download/v0.9.1/Cafelab-mac-v0.9.1-x86_64.dmg",
+  "dmg_sha256": "e3b5e1047565c3b630a614680b8b30fe6df58e0b09e0d25355b0190f35cb1474",
   "suite_url": null,
-  "notes": "Pulsar + AlienControl v0.9.0 (Build #6) — Unified macOS x86_64 hardware monitor & Alienware Command Center (100% Rust Slint UI)"
+  "notes": "Cafelab-mac v0.9.1 (Build #2) — 重命名 Cafelab-mac、开机自动启动、国内直连天气双引擎修复、Arrow Lake HybridPM 满血睿频 + DDR5 温度、m18 R2 与 Area-51 18 双机型自适应睡眠引擎"
 }
