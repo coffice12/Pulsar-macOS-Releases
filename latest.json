@@ -1,15 +1,15 @@
 {
   "version": "0.9.2",
-  "build": 13,
+  "build": 14,
   "tag": "v0.9.2",
-  "commit": "f3f182ef29d2",
-  "published_at": "2026-12-07T12:55:22Z",
+  "commit": "0affbb557b5a",
+  "published_at": "2026-12-08T08:35:36Z",
   "repo": "coffice12/Pulsar-macOS-Releases",
   "zip_url": "https://github.com/coffice12/Pulsar-macOS-Releases/releases/download/v0.9.2/Cafelab-mac-App-v0.9.2-x86_64.zip",
-  "zip_sha256": "c52c921f9f624821e5c0db0cb626e0f99ef8f545b25d1f5dc105aeec69593fcc",
-  "zip_size": 27938799,
+  "zip_sha256": "b4228c57ec92be488abd95d7b64eb46b617d00774a4e8d37d5d4386b9ff4ff40",
+  "zip_size": 27946987,
   "dmg_url": "https://github.com/coffice12/Pulsar-macOS-Releases/releases/download/v0.9.2/Cafelab-mac-v0.9.2-x86_64.dmg",
-  "dmg_sha256": "ce20293a4b7a65129f00c2faac459aaef8e993de3e4b5a7e526eb673af47d4b0",
+  "dmg_sha256": "9d46ce4fda6fbecf5a57902b772b6252f3e4fd26975370a0c122c9d7406c4377",
   "suite_url": null,
-  "notes": "Pulsar + AlienControl v0.9.2 (Build #13) — Unified macOS x86_64 hardware monitor & Alienware Command Center (100% Rust Slint UI)"
+  "notes": "Pulsar + AlienControl v0.9.2 (Build #14) — Unified macOS x86_64 hardware monitor & Alienware Command Center (100% Rust Slint UI)"
 }
